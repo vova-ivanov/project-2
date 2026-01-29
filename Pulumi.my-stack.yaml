@@ -1,0 +1,2 @@
+config:
+  aws-ts-lambda-slack:slackWebhookUrl: "http://my-company.org/slack-webook"

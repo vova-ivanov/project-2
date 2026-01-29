@@ -1,0 +1,11 @@
+name: aws-ts-lambda-slack
+description: AWS Lambda with a Slack webhook
+runtime: nodejs
+
+template:
+  description: Deploy a Slack webhook Lambda function.
+  config:
+    aws:region:
+      description: AWS Region
+      default: us-west-2
+ 
